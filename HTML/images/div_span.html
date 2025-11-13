@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Div ve Span Kullanımı</title>
+  </head>
+  <body>
+    <!--Div bir bölme oluşturmak için kullanılır. Örneğin ürünlerin listelendiği bir html 
+sayfasında her bir ürünü bir div içine alabiliriz. Eğer ki 50 tane ürün göstereceksek 
+50 tane div ile ürünlerin her birini sistematik bir şekilde gruplayabiliriz. Bu 
+gruplama sayesinde ortak olarak hareket eden her bir ürün div’ine ortak görüntü 
+özellikleri yani css kodları uygulayabiliriz. 
+Ya da body etiketinden hemen sonra bir div ekleyip tüm içerikleri bir div içine 
+alarak tüm sayfaya bir genişlik uygulayabiliriz. 
+** div etiketide p etiketi gibi bir block etikettir.
+
+Span etiketi bir text içindeki her hangi bir kelime ya da kelime grubuna bir stil 
+kodu eklemek istediğimizde kullandığımız bir etikettir.  
+Inline etiket olduğundan dolayı bir alt satıra geçmez dolayısıyla bir cümle içindeki 
+her hangi bir kelimeyi kolaylıkla span etiketi içine alabiliriz. -->
+    <div id="header" style="color: #111">
+      <h1>Başlık</h1>
+
+      <p>
+        Lorem, ipsum dolor
+        <span style="color: blue">Lorem ipsum dolor sit.</span>sit amet
+        consectetur adipisicing elit. Numquam, similique animi delectus deserunt
+        vel velit ullam blanditiis odit quae aperiam. Nobis nemo minus fuga iste
+        libero, ab molestias similique consequatur!
+      </p>
+      <p>
+        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Itaque, esse.
+      </p>
+    </div>
+
+    <div id="menu">menüler</div>
+    <div id="content">içerik bölümü</div>
+  </body>
+</html>

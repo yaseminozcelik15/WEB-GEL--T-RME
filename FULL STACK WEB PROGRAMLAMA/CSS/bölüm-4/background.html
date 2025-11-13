@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      /* html, body {
+            height: 100%;
+        } */
+
+      body {
+        margin: 0;
+      }
+
+      #header {
+        position: relative;
+        background-color: red;
+        background-image: url("bg.jpg");
+        height: 100vh;
+        /* 1. vh nedir?
+
+vh → viewport height (görünür ekran yüksekliği).
+
+1vh = ekran yüksekliğinin %1’i.
+
+Yani ekranın yüksekliği 1000px olsa:
+
+1vh = 10px
+
+100vh = 1000px (tam ekran yüksekliği)
+
+2. height: 100vh; ne yapar?
+
+Bir elementin yüksekliğini ekranın tamamı kadar yapar.
+
+Tarayıcı penceresinin yüksekliği kadar olur.
+
+Kaydırma çubuğu çıkmazsa, element tam ekranı kaplar. */
+        /* width: 80vw; */
+      }
+
+      #header h1 {
+        margin: 0;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        /* Burada top: 50%; left: 50%; dediğinde,
+             elementin sol üst köşesi tam ortada olur.
+Ama sen aslında elementin kendisini (ortasıyla birlikte) ortalamak 
+istersin. İşte translate(-50%, -50%) bu noktada devreye girer. 
+Elemanı kendi boyutunun yarısı kadar sola ve yukarı kaydırarak,
+tam ortada görünmesini sağlar. */
+        font-size: 80px;
+        color: red;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="header">
+      <h1>Background Text</h1>
+    </div>
+  </body>
+</html>

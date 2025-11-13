@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Borders</title>
+    <style>
+      .kutu {
+        width: 150px;
+        height: 150px;
+        background: lightslategrey;
+        margin: 15px;
+        padding: 20px;
+
+        /*padding içeriden boşluk bırakırken;
+         margin dışarıdan boşluk bırakıyor*/
+      }
+      #kutu1 {
+        border: 3px solid blue;
+        border-radius: 50%;
+        /*daire şeklinde olabilmesi için en boy oranı eşit olamsı gerekir
+        width ve height değerlerinin eşit olması gerekir aynı 
+        zamanda border-radius değerinin de 50% olması gerekir*/
+      }
+      #kutu2 {
+        border-top: 3px solid lightsalmon;
+        border-right-style: groove;
+        /*CSS’te bu özellik, bir elementin
+         sağ kenarlığının (border-right) stilini belirler.
+         groove değeri ise “oyuk/çukur” gibi görünen 3D bir kenarlık oluşturur.*/
+      }
+      #kutu3 {
+        border-width: 5px;
+        border-style: double;
+        border-color: seagreen;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="kutu" id="kutu1">kutu 1</div>
+    <div class="kutu" id="kutu2">kutu 2</div>
+    <div class="kutu" id="kutu3">kutu 3</div>
+  </body>
+</html>

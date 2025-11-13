@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Link ve Buton biçimlendirme</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <style>
+      a {
+        color: aquamarine;
+        font-size: 20px;
+        margin: 10px;
+        text-decoration: none;
+      }
+      a:hover {
+        /*hover üzerine gelindiğinde ne olsunu belirler*/
+        color: yellowgreen;
+        background: rosybrown;
+        text-decoration: none;
+        font-size: 50px;
+      }
+      .buton {
+        padding: 10px 20px;
+        background: rgb(255, 182, 193, 0.5);
+        border-radius: 3px solid lightgray;
+        border-radius: 30px;
+        color: white;
+      }
+      .buton:hover {
+        background-color: blueviolet;
+        color: rosybrown;
+      }
+      .buton2 {
+        padding: 10px 20px;
+        background-color: white;
+        border-radius: 30px;
+        border: 2px solid darkcyan;
+        color: bisque;
+      }
+      .buton2:hover {
+        background-color: violet;
+        color: white;
+      }
+      i {
+        color: yellow;
+        font-size: 30px;
+      }
+    </style>
+  </head>
+  <body>
+    <a href="#">Link 1</a>
+    <a href="#">Link 2</a>
+    <a href="#">Link 3</a>
+    <a href="#">Link 4</a>
+
+    <br /><br /><br />
+
+    <button class="buton"><i class="fa-solid fa-house"></i></button>
+    <button class="buton"><i class="fa-solid fa-address-card"></i></button>
+    <button class="buton"><i class="fa-solid fa-bars"></i></button>
+    <button class="buton"><i class="fa-solid fa-phone"></i></button>
+
+    <br /><br /><br />
+
+    <button class="buton2">Anasayfa</button>
+    <button class="buton2">Hakkımızda</button>
+    <button class="buton2">Kategoriler</button>
+    <button class="buton2">İletişim</button>
+  </body>
+</html>

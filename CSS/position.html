@@ -1,0 +1,174 @@
+<!--
+position:static de alt alta divler sıralanıyor
+
+position:relative de farklı olarak left right top bottom şeklinde 
+kullanabiliyoruz
+
+position:absolute relative başlangıç noktasından belirli bir değer öteliyordu
+bir boşluk bırakıyordu absolute ise sayfanın başlangıç noktasından
+itibaren boşluk bırakıyor 
+
+position:fixed absolute dan farkı biz sayfayı değiştirmemize rağmen yani sayfa scroll 
+şeklinde aşağıya inmenize rağmen fixed da belirttiğimiz konumda sabit kalıyor
+yani örneğin bir div i nereye koyarsak koyalım sayfada aşağı bile inmemize rağmen 
+orada sabit durur.
+
+position türleri
+1. static (varsayılan)
+
+Eğer position belirtmezsen, otomatik olarak static olur.
+
+Elementler normal akışa göre (üstten alta, soldan sağa) yerleşir.
+
+top, left, right, bottom çalışmaz.
+
+📌 Örnek:
+
+div {
+  position: static; /* varsayılan */
+}
+
+2. relative (göreceli)
+
+Element normal yerinde kalır ama top, left, right, bottom değerleriyle kendi konumuna göre oynatabilirsin.
+
+Yani bir anlamda "kaydırma" yapar.
+
+📌 Örnek:
+
+div {
+  position: relative;
+  top: 20px;  /* aşağıya 20px kayar */
+  left: 30px; /* sağa 30px kayar */
+}
+
+3. absolute (kesin konumlandırma)
+
+Element normal akıştan çıkar, diğer elementler onun yokmuş gibi davranır.
+
+top, left, right, bottom değerleri, en yakın position’lı (relative, absolute, fixed, sticky) ata (parent) elemente göre hesaplanır.
+
+Eğer hiç parent’ı position’lı değilse, sayfanın body’sine göre konumlanır.
+
+📌 Örnek:
+
+div {
+  position: absolute;
+  top: 0;
+  right: 0;
+}
+
+
+➡️ Bu, kutuyu sayfanın sağ üst köşesine yapıştırır.
+
+4. fixed (sabit)
+
+Ekrana göre sabitlenir.
+
+Sayfayı aşağı/yukarı kaydırsan bile aynı yerde kalır.
+
+Genellikle menü çubukları, butonlar, “yukarı çık” ikonları için kullanılır.
+
+📌 Örnek:
+
+div {
+  position: fixed;
+  bottom: 10px;
+  right: 10px;
+}
+
+
+➡️ Sağ alt köşeye sabitlenmiş bir kutu olur.
+
+5. sticky (yapışkan)
+
+Normalde relative gibi davranır.
+
+Ama sayfayı kaydırırken belirlediğin bir noktaya geldiğinde oraya yapışır.
+
+Genellikle menü çubukları için çok kullanılır.
+
+📌 Örnek:
+
+div {
+  position: sticky;
+  top: 0; /* sayfanın üstüne yapışır */
+}
+
+🔹 Kısaca benzetme 🎨
+
+static → Hiç dokunma, olduğu yerde dursun.
+
+relative → Yerinde dursun ama biraz kaydır.
+
+absolute → Normal yerinden kopar, başka bir yere sabitle.
+
+fixed → Ekrana sabitle, scroll’dan etkilenmesin.
+
+sticky → Kaydırırken belirli bir yere yapışsın.
+
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Position</title>
+
+    <style>
+      .kutu {
+        width: 150px;
+        height: 150px;
+      }
+      #kutu1 {
+        background: lightpink;
+        position: fixed;
+        bottom: 0;
+        right: 0;
+
+        /*kutu aşağı kaydırsan bile kaybolmaz sabit yerinde durur*/
+      }
+      #kutu2 {
+        background: lightgreen;
+        position: absolute;
+        top: 50px;
+        left: 50px;
+        /* relative kutunun eski başlangıç noktasından boşluk bırakıyordu 
+        fakat absolute da sayfanın başlangıç noktasından boşluk bırakıyor*/
+      }
+      #kutu3 {
+        background: lightblue;
+        position: relative;
+        top: 50px;
+        left: 50px;
+        /* sayfanın değil kutunu eski başlangıç noktasında
+        boşluk bıraktı relative olduğu için*/
+      }
+      #kutu4 {
+        background: lightgoldenrodyellow;
+        width: 100%;
+        position: sticky;
+        top: 50px;
+      }
+    </style>
+  </head>
+  <body>
+    <p>
+      Lorem ipsum dolor sit amet consectetur, adipisicing elit. Libero eligendi
+      totam reiciendis ipsa laboriosam at, maxime, ab sapiente culpa eius
+      numquam est? Error aut nulla, numquam quod sed fugiat quis!
+    </p>
+    <p>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Iste a expedita
+      ipsa ducimus eligendi, iure explicabo possimus enim similique eum. Quod
+      quis ipsam impedit fuga soluta, rerum quisquam ab odit.
+    </p>
+    <div class="kutu" id="kutu1">Kutu 1</div>
+    <div class="kutu" id="kutu2">Kutu 2</div>
+    <div class="kutu" id="kutu3">Kutu 3</div>
+    <div class="kutu" id="kutu4">Kutu4</div>
+
+    <div style="height: 3000px"></div>
+  </body>
+</html>

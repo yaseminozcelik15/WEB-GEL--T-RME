@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Display</title>
+    <style>
+      div {
+        width: 400px;
+        height: 100px;
+        background: lightskyblue;
+        margin: 5px;
+        display: inline-block;
+        /*display:inline-block da hem inline olsun yanyana gelsin hem block olsun 
+        bir satırı kaplasın istiyorsak kullanabiliriz bu şekilde genişlik ve yükseklik değeri devreye 
+        girecektir sayfayı genişlettiğimizde divler yanyana getirebiliriz sayfa 
+        daraldıkça alt satıra geçicektir
+        none dediğimizde ise görünmez hale gelecektir*/
+      }
+      a {
+        display: block;
+      }
+      span {
+        display: block;
+      }
+      #kutu {
+        display: none;
+      }
+    </style>
+  </head>
+  <body>
+    <!--Normal haline inline denir
+    fakat bir linkin bir satırı kapsamasını istiyorsak
+    o zaman display:block kullanırız-->
+    <!--Div de ise block du biz onu inline a çevirebiliriz
+    o zaman birden fazla div aynı satıra sığabilir
+    block olan divi inline yaparsak bu sever içindeki öğe kadar
+    yer kaplar
+    inline olarak seçilen displayde genişlik ve yüksekliğini
+    değiştiremiyoruz
+    span ın orjinali inline dır-->
+    <div id="kutu">Kutu1</div>
+    <div id="kutu2">Kutu2</div>
+
+    <a href="">Link1</a>
+    <a href="">Link2</a>
+    <a href="">Link3</a>
+    <br /><br />
+    <span>Lorem ipsum dolor sit amet consectetur.</span>
+    <span>Lorem ipsum dolor sit amet consectetur.</span>
+    <span>Lorem ipsum dolor sit amet consectetur.</span>
+  </body>
+</html>

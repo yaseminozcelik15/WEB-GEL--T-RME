@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formlar</title>
+  </head>
+  <body>
+    <!--Görevi, <form> ... </form> etiketleri içinde bulunan html kontrolleri aracılığıyla 
+kullanıcılardan toplanan bilgileri server'a göndermektir. 
+ 
+Örneğin bir internet sitesindeki üyelik formunu doldurduğumuzda girdiğimiz bilgileri form 
+nesnesi tarayıcıdan alıp server'a taşır. 
+** Henüz programlama kısmına geçmediğimizden dolayı verilerin nasıl taşınacağını 
+bilmiyoruz şu an sadece form tasarımı ile ilgileniyoruz. 
+ 
+Form Kontrol Türleri ; 
+ 
+<input type="text">   :  Alınacak olan bilgi sözel bir ifade ise kullanılır.  
+Örneğin ; Ad ,adres vb. 
+<input type="radio">   :  Alınacak olan bilgi çoklu seçim içinden sadece birinin seçilmesi 
+istendiğinde kullanılır. Örneğin cinsiyet. 
+<input type="checkbox">   :  Alınacak olan bilgi sunulan alternatifler içinden birden fazla 
+seçim istendiğinde kullanılır. Örneğin hobiler. 
+<select> : Seçenekler arasından sadece birinin seçilmesini istediğimiz zaman kullanılır. 
+Örneğin, şehir seçimi.multiple dersek birden fazla seçeneği seçebiliriz
+<input type="submit">   :  Formu server'daki web programına gönderecek olan buton. -->
+    <form>
+      <p>Ad: <input type="text" name="ad" /></p>
+      <p>Soyad: <input type="text" name="Soyad" /></p>
+
+      <p>Eposta: <input type="email" name="email" /></p>
+      <p>Parola: <input type="password" name="password" /></p>
+      <p>parolayı Hatırla <input type="checkbox" name="parola hatırla" /></p>
+      <p>
+        Cinsiyetiniz: Erkek <input type="radio" name="cinsiyet" /> Kadın
+        <input type="radio" name="cinsiyet" />
+      </p>
+
+      <p>
+        Hobileriniz: <br />
+        Kitap okumak:<input type="checkbox" name="hobi" /> Film izlemek:<input
+          type="checkbox"
+          name="hobi"
+        />
+        Spor yapmak <input type="checkbox" name="hobi" />
+      </p>
+      <p>
+        Doğum Yeriniz: <br />
+        <select multiple name="doğumyeri">
+          <option>Eskişehir</option>
+          <option>İstanbul</option>
+          <option>İzmir</option>
+        </select>
+      </p>
+    </form>
+  </body>
+</html>

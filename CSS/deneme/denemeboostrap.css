@@ -1,0 +1,189 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.div1 {
+  width: 100%;
+  height: auto;
+  background-color: midnightblue;
+  color: white;
+  display: inline-block;
+  position: fixed;
+}
+.p1 {
+  float: left;
+  padding: 20px;
+  color: white;
+}
+.p2 {
+  float: right;
+  padding: 20px;
+  color: white;
+}
+.div2 {
+  width: 100%;
+  height: 650px;
+  text-align: center;
+  color: white;
+  background-color: aquamarine;
+}
+.img1 {
+  border: 2px solid none;
+  border-radius: 60%;
+}
+.p3 {
+  font-size: 30px;
+}
+.h1 {
+  color: midnightblue;
+  text-align: center;
+}
+
+.img2 {
+  width: 28%;
+  height: 325px;
+  float: left;
+  margin: 40px;
+  border: 2px solid none;
+  border-radius: 50%;
+}
+.img2:hover {
+  background-color: blanchedalmond;
+  opacity: 0.5;
+}
+.img3 {
+  width: 28%;
+  height: 325px;
+  float: left;
+  margin: 40px;
+  border: 2px solid none;
+  border-radius: 50%;
+}
+.img3:hover {
+  background-color: bisque;
+  opacity: 0.5;
+}
+.div4 {
+  width: 100%;
+  height: 100px;
+  background-color: aquamarine;
+  color: white;
+  display: inline-block;
+}
+
+.h2 {
+  background-color: aquamarine;
+  width: 100%;
+  height: auto;
+  display: inline-block;
+  text-align: center;
+  color: white;
+}
+.container {
+  display: flex;
+  justify-content: space-between; /* Elemanları sağa ve sola ayırır */
+  align-items: center; /* Dikeyde ortalar (isteğe bağlı) */
+  width: 100%;
+  height: 250px; /* Genişliği kaplasın */
+}
+
+.left {
+  color: #333;
+  font-size: 30px;
+  color: white;
+  padding: 50px;
+}
+
+.right {
+  color: #555;
+  font-size: 30px;
+  padding: 50px;
+  color: white;
+}
+.button1 {
+  text-align: center;
+  background-color: aquamarine;
+  color: white;
+  width: 150px;
+  height: 60px;
+  border: 2px solid white;
+}
+.button1:hover {
+  background-color: white;
+  color: black;
+}
+.div5 {
+  text-align: center;
+  width: 100%;
+  height: auto;
+  background-color: aquamarine;
+  padding: 100px;
+}
+.h3 {
+  font-size: 40px;
+  color: black;
+  text-align: center;
+}
+.div6 {
+  text-align: center;
+}
+.message {
+  height: 100px;
+  width: 350px;
+  border: none;
+}
+.name {
+  height: 100px;
+  width: 350px;
+  border: none;
+}
+.email {
+  height: 100px;
+  width: 350px;
+  border: none;
+}
+.text {
+  height: 100px;
+  width: 350px;
+  border: none;
+}
+.button2 {
+  background-color: green;
+  color: white;
+  border: none;
+}
+.div7 {
+  float: left;
+  padding: 100px;
+}
+.div8 {
+  background-color: aquamarine;
+  width: 100%;
+  height: auto;
+}
+
+.div9 {
+  float: left;
+  padding: 100px;
+  text-align: center;
+}
+.button3 {
+  border-radius: 100%;
+}
+.div10 {
+  text-align: center;
+
+  padding: 100px;
+}
+.footer {
+  background-color: darkblue;
+  width: 100%;
+  height: auto;
+  display: inline-block;
+  text-align: center;
+}
+.p12 {
+  color: white;
+  text-align: center;
+}

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <!--bir etiketinin her hangi bir parçasını seçmek istediğimizde kullanırız.  
+Pseudo class selector' larından farklı olarak "::" sembolü kullanılır. 
+ 
+ 
+selector::pseudo-element { 
+    property:value; 
+} 
+
+p::first-line { 
+     
+} 
+ 
+** <p> etiketinin kapsamındaki yazı içinde ilk satırı seçmek 
+istediğimizde kullanırız. Bir kapsamın içindeki bir parçayı seçtiğimize 
+dikkat ediniz. 
+ 
+p::first-letter { 
+ 
+} 
+ 
+** <p> etiketi içindeki yazının ilk harfini seçer. 
+-->
+    <style>
+      p::first-line {
+        /*p::first-line { ... }
+
+p etiketi: Bu CSS sadece <p> yani paragraf etiketleri için geçerlidir.
+
+::first-line pseudo-element’i: Paragrafların sadece ilk satırını hedefler.
+📌 Yani <p> içindeki yazının yalnızca ilk satırına özel stil uygulanır. Paragraf uzun olsa bile sadece ilk satır etkilenir.*/
+        font-weight: bold;
+        /*font-weight: bold;
+
+Paragrafın ilk satırındaki yazılar kalın (bold) yapılır.
+
+Normalde font-weight değeri normal iken burada bold seçildiği için görsel olarak daha dikkat çekici olur.*/
+        color: brown;
+        word-spacing: 3px;
+        /*word-spacing: 3px;
+
+İlk satırdaki kelimeler arasında 3 piksel boşluk ekler.
+
+Normalde tarayıcı kelimeler arasına tek boşluk bırakır. Bu özellik ile kelime araları biraz daha açılmış olur.*/
+        letter-spacing: 1px;
+        /*letter-spacing: 1px;
+
+İlk satırdaki harfler arasına 1 piksel ek boşluk koyar.
+
+Bu da yazının daha geniş ve ferah görünmesini sağlar.*/
+      }
+      p.about::first-line {
+        /*p.about
+
+p → Bu seçim paragraf (<p>) etiketlerini hedef alıyor.
+
+.about → Sadece class="about" olan paragrafları seçiyor.
+👉 Yani <p> etiketi olacak ve içinde class="about" yazacak.*/
+        color: green;
+      }
+      p::first-letter {
+        /*1️⃣ p
+
+Bu seçim tüm <p> (paragraf) etiketlerini hedef alır.
+
+Yani sayfandaki bütün paragraflar için geçerli olacak.
+
+2️⃣ ::first-letter
+
+Bu bir pseudo-element (sözde element).
+
+Paragrafın sadece ilk harfini seçer.
+
+İlk harfi ayrı bir şekilde stilize etmeye yarar.
+
+📌 Örneğin:
+Merhaba dünya → Burada sadece M harfi seçilir.
+
+3️⃣ { font-size: 48px; }
+
+Paragrafın ilk harfinin yazı boyutunu 48px yapar.
+
+Normalde paragraf yazı boyutu diyelim 16px ise, sadece ilk harf diğerlerinden çok daha büyük görünür.*/
+        font-size: 48px;
+      }
+      ::selection {
+        /*1️⃣ ::selection
+
+Bu da bir pseudo-element (sözde element).
+
+Kullanıcının sayfada fare ile seçtiği (highlight ettiği) metin kısmını hedef alır.
+
+Yani bir yazıyı fare ile sürükleyip seçtiğinde ya da klavye ile seçtiğinde devreye girer.
+
+📌 Normalde seçili yazının arka plan rengi mavi, yazı rengi beyazdır (tarayıcıya göre değişebilir). Bu özellik ile bunu özelleştirebilirsin.*/
+        background-color: hotpink;
+      }
+      p::after {
+        /*1️⃣ p::after
+
+p → Sayfadaki tüm <p> (paragraf) etiketlerini hedef alır.
+
+::after → Bu pseudo-elementtir ve paragrafın sonuna sanal (gerçek HTML’de olmayan) bir içerik ekler.
+
+Yani <p> etiketi kapandığında, sonuna ekstra bir şey eklenmiş gibi görünür.
+
+2️⃣ content: '\261D';
+
+content özelliği, eklenen sanal içeriğin ne olacağını belirler.
+
+\261D → Unicode bir karakterdir ve bu kodun karşılığı ☝ (işaret parmağı yukarı) simgesidir.
+
+Yani her paragrafın sonuna otomatik olarak ☝ simgesi eklenir.
+
+3️⃣ font-size: 35px;
+
+Eklenen simgenin (☝) boyutunu 35px yapar.
+
+Normal paragraf yazısından çok daha büyük görünür.
+
+4️⃣ padding: 10px;
+
+Simgenin etrafına 10px boşluk ekler.
+
+Böylece simge, paragraf metnine yapışmaz; biraz uzak durur.*/
+        content: "\261D";
+        font-size: 35px;
+        padding: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Pseudo classes -->
+
+    <!-- Pseudo elements  -->
+
+    <p>
+      Lorem ipsum, dolor sit amet consectetur adipisicing elit. Assumenda in
+      nihil animi, voluptate possimus amet nostrum similique! Itaque, ipsa.
+      Dicta hic quasi inventore distinctio odio rem nihil atque impedit tenetur.
+    </p>
+
+    <p class="about">
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Quos, pariatur
+      asperiores sunt odit error reiciendis corrupti deserunt explicabo
+      exercitationem consectetur. Deserunt quasi harum magnam nihil consectetur
+      dignissimos tempora sapiente maiores!
+    </p>
+  </body>
+</html>

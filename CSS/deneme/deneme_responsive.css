@@ -1,0 +1,91 @@
+.div1 {
+  width: 100%;
+  height: auto;
+  display: inline-block;
+  background-color: steelblue;
+  padding: 250px;
+  color: white;
+  text-align: center;
+}
+
+i {
+  font-size: 50px;
+}
+
+div p {
+  font-size: 25px;
+}
+
+div button {
+  background-color: steelblue;
+  font-size: 25px;
+  border: 1px solid white;
+  color: white;
+}
+div button:hover {
+  background-color: white;
+  color: steelblue;
+}
+
+.div2 {
+  text-align: center;
+}
+
+.div3 {
+  background-color: steelblue;
+  display: inline-block;
+  width: 100%;
+  height: auto;
+}
+.alt1 {
+  background-color: white;
+  float: left;
+  margin: 20px;
+}
+.alt2 {
+  float: left;
+  background-color: white;
+  margin: 20px;
+}
+.alt3 {
+  float: left;
+  background-color: white;
+  margin: 20px;
+}
+.div3 div {
+  text-align: center;
+  padding: 60px;
+}
+
+.div4 {
+  text-align: center;
+}
+.div5 {
+  background-color: lightblue;
+  float: left;
+  text-align: center;
+  width: 50%;
+  display: inline-block;
+}
+.div6 {
+  background-color: cadetblue;
+  float: left;
+  text-align: center;
+  width: 50%;
+  display: inline-block;
+}
+* {
+  box-sizing: border-box;
+}
+.span {
+  color: green;
+}
+.div7 {
+  background-color: black;
+  width: 100%;
+  height: auto;
+  color: white;
+}
+.div7 p {
+  text-align: center;
+}

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>margin</title>
+
+    <style>
+      /*margin:0 demek hiç boşluk bırakma demektir*/
+
+      .kutu {
+        width: 150px;
+        height: 150px;
+      }
+      #kutu1 {
+        background: lightpink;
+      }
+      #kutu2 {
+        background: lightgreen;
+        margin: auto;
+        /*margin:auto sayfanın orta kısmına konumlar yani sürekli sayfanın ortasında
+        olmasını istedeiğimiz şey için kullanırız*/
+      }
+      #kutu3 {
+        background: lightblue;
+      }
+      span {
+        margin: 50px;
+        background: lightcoral;
+        display: inline-block;
+        /*sağdan ve soldan 50px boşluk bırakır bir kutu yanındaki 
+        kutuda 50px boşluk bırakır toplamda sağdan ve soldan 100px
+        boşluk bırakmış olur bu nedenle alttan ve üstten daha az boşluk
+        bırakmış gibi gözükür 50px boşluk bırakır eğer 50px verdiyseniz değeri*/
+        /*span ın normal hali inline olduğu için sadece sağdan
+        ve soldan boşluk bırakabilir üstten ve alttan boşluk bırakamaz
+        */
+      }
+    </style>
+  </head>
+  <body>
+    <div class="kutu" id="kutu1">Kutu 1</div>
+    <div class="kutu" id="kutu2">Kutu 2</div>
+    <div class="kutu" id="kutu3">Kutu 3</div>
+    <!--span ın normal hali inline dır-->
+    <span>1</span><span>2</span><span>3</span><span>4</span>
+  </body>
+</html>

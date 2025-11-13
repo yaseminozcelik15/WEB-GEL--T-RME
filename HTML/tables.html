@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <!--Tablo oluşturmak için kullanılır. 
+• Her satır <tr> ile ifade edilir. 
+• Satır içindeki her kolon <td> ile ifade edilir. 
+• Başlık kolonu <th> ile ifade edilir. 
+• Tablo genişliği style="width:100%" ile verilir. 
+• Satır birleştirmek için rowspan kullanılır. 
+• Sütun birleştirmek için colspan kullanılır.-->
+    <table border="2" width="100%">
+      <thead>
+        <tr>
+          <th>Araç Adı</th>
+          <th>Fİyatı</th>
+          <th>Açıklama</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr>
+          <td>X</td>
+          <td>100000</td>
+          <td rowspan="2">Açıklama 1 Açıklama 1</td>
+        </tr>
+        <tr>
+          <td>Y</td>
+          <td>200000</td>
+        </tr>
+        <tr>
+          <td colspan="3">Açıklama 3 Açıklama 3</td>
+        </tr>
+      </tbody>
+    </table>
+  </body>
+</html>

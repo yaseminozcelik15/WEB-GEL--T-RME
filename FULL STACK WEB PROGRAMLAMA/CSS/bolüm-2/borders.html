@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <!--
+Css border html nesnelerinin etrafına kenarlık eklemek için kullanılır.
+
+Border' a verebileceğimiz 3 özellik vardır. Bunlar border-style, border-width ve border-color özellikleridir.
+
+1-) border-style: çizgi türünü temsil eder.
+
+** Border-style' nin alabileceği değerler;
+
+.dotted {border-style: dotted;}
+.dashed {border-style: dashed;}
+.solid {border-style: solid;}
+.double {border-style: double;}
+.groove {border-style: groove;}
+.ridge {border-style: ridge;}
+.inset {border-style: inset;}
+.outset {border-style: outset;}
+.none {border-style: none;}
+.hidden {border-style: hidden;}
+.mix {border-style: dotted dashed solid double;}
+
+2-) border-width: çizgi kalınlığını temsil eder.
+
+<p class="one">Some text.</p>
+<p class="two">Some text.</p>
+
+.one {
+    border-style: solid;
+    border-width: 5px;
+    padding:5px;
+}
+.two {
+    border-style: solid;
+    border-width: 2px;
+    padding:5px;
+}
+
+
+3-) border-color: çizgi rengini temsil eder.
+
+.one {
+    border-style: solid;
+    border-width: 5px;
+    padding:5px;
+    border-color:red;
+}
+
+.two {
+    border-style: solid;
+    border-width: 2px;
+    padding:5px;
+    border-color:red blue green yellow;
+}
+
+Örneğimizde border-color dediğimizde 4 köşeden bir renklendirme yapabiliyoruz. Alternatif olarak her köşe için bir renklendirme de yapabiliriz.
+
+** border-color: red blue green yellow; (top,right,bottom,left şeklinde saat yönünde)
+
+Örneklerimizde olduğu gibi bir border uygulamak istediğimizde border-style, border-width ve border-color özelliklerini tek tek belirtiyoruz ki bunun daha kısa bir yolu var.
+
+border: çizgi kalınlığı çizgi türü çizgi rengi, şeklinde 3 özelliği de aynı satırda verebiliriz.
+
+.one {
+    border:1px solid red;
+}
+.two {
+    border:5px solid green;
+}
+
+    -->
+    <style>
+      * {
+        margin: 0;
+      }
+
+      #showcase {
+        background-color: #2e4c6d;
+        padding: 50px;
+      }
+      h1 {
+        padding: 20px;
+        background-color: #396eb0;
+        border-left: 5px solid white;
+        /* border-top: 5px solid white; */
+        /* border-right: 5px solid white; */
+        /* border-top-width: 5px;
+            border-left-width: 5px;
+            border-bottom-width: 5px;
+            border-top-style: solid;
+            border-color: white; */
+      }
+      #how-it-works {
+        background-color: #fc997c;
+      }
+      nav {
+        background-color: #daddfc;
+        padding: 20px;
+        border-bottom: 3px solid #fc997c;
+      }
+
+      a {
+        padding: 5px;
+        border: 1px solid #396eb0;
+        border-radius: 5px;
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Movies</a>
+      <a href="#">Contact</a>
+    </nav>
+
+    <main>
+      <section id="showcase">
+        <h1>Welcome to MovieApp</h1>
+      </section>
+      <section id="how-it-works">
+        <h2>How it works?</h2>
+      </section>
+    </main>
+  </body>
+</html>

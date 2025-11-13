@@ -1,0 +1,36 @@
+/*
+(p) --> Tüm p Etiketleri
+
+(div p) --> div içerisindeki tüm p etiketleri
+
+(div,p) --> Tüm div ve tüm p etiketleri
+
+(p+div) --> p etiketinden sonra gelen div etiketi
+*/
+
+div p {
+  color: red;
+}
+
+.container div {
+  color: royalblue;
+}
+
+.container div p {
+  color: royalblue;
+}
+
+div,
+p {
+  /* tüm divler ve tüm p etiketleri anlamına gelir*/
+  color: red;
+}
+
+p {
+  color: red;
+}
+
+p + div {
+  /*paragraftan sonra gelen div anlamına gelir*/
+  color: red;
+}

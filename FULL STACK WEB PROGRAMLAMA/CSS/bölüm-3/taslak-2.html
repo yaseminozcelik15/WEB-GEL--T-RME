@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      #header {
+        color: bisque;
+        background-color: mediumpurple;
+        padding-bottom: 20px;
+        padding-top: 20px;
+      }
+
+      .clearfix::after {
+        content: "";
+        display: block;
+        clear: both;
+      }
+      .footer {
+        color: bisque;
+        background-color: mediumpurple;
+        padding-bottom: 20px;
+        padding-top: 20px;
+      }
+
+      #div {
+        background-color: #fff;
+        width: 25%;
+
+        float: left;
+      }
+      #div2 {
+        background-color: #fff;
+        width: 75%;
+
+        float: right;
+      }
+      .li {
+        background-color: blueviolet;
+        color: #fff;
+        list-style: none;
+        padding: 15px 15px;
+        padding-right: 150px;
+      }
+      .lii {
+        background-color: blueviolet;
+        color: #fff;
+        list-style: none;
+        margin-top: 15px;
+        padding: 15px 15px;
+        padding-right: 150px;
+      }
+      .liii {
+        background-color: blueviolet;
+        color: #fff;
+        list-style: none;
+        margin-top: 15px;
+        padding: 15px 15px;
+        padding-right: 150px;
+      }
+      ul :hover {
+        cursor: pointer;
+        background-color: #8267be;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="clearfix">
+      <header id="header">
+        <h1>Header</h1>
+      </header>
+      <div id="div">
+        <ul id="ul">
+          <li class="li">html</li>
+          <li class="lii">Css</li>
+          <li class="liii">Javascript</li>
+        </ul>
+      </div>
+      <div id="div2">
+        <h1>Komple Web Geliştirme Eğitimi</h1>
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipisicing elit. Maiores,
+          aliquid facilis dolore consectetur repellat consequuntur porro, eius
+          eligendi eaque illum soluta ut! Sint, iusto expedita. Cupiditate
+          voluptatem aliquam nulla quis.
+        </p>
+        <p>
+          Lorem ipsum dolor sit amet consectetur, adipisicing elit. Beatae esse,
+          a enim voluptatem nemo veritatis corporis vel quod nostrum quis hic
+          nam quam sunt delectus ut vero libero recusandae assumenda.
+        </p>
+      </div>
+    </main>
+    <footer>
+      <h1 class="footer">footer</h1>
+    </footer>
+  </body>
+</html>

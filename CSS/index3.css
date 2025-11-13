@@ -1,0 +1,65 @@
+/* Pseudo Element
+bir etiketinin her hangi bir parçasını seçmek istediğimizde kullanırız.  
+Pseudo class selector' larından farklı olarak "::" sembolü kullanılır. 
+ 
+ 
+selector::pseudo-element { 
+    property:value; 
+}
+*/
+
+p::first-line {
+  font-weight: bold;
+  color: darkred;
+  word-spacing: 2px;
+  letter-spacing: 2px;
+}
+
+p::first-letter {
+  font-size: 50px;
+}
+
+/*Pseudo Class
+html etiketlerinin durumunu kontrol ettikten sonra uygulayacağımız css kodları için 
+kullanılır. 
+** css kodları bir etiketin tamamı için kullanılır. 
+ 
+selector:pseudo-class { 
+     property:value; 
+}
+*/
+
+ul li {
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+ul li:first-child {
+  /* ilk elemanı değiştirmek için first-child*/
+  background-color: green;
+}
+
+ul li :last-child {
+  background-color: blue;
+  /* son elemanın üzerinde değişiklik yapar*/
+}
+
+a:visited {
+  /* ziyaret edilen linkin rengini değiştirir*/
+  color: fuchsia;
+}
+
+a:hover {
+  /*üzerine gelince gösterilecek renkleri belirler*/
+  color: white;
+  background: lightblue;
+}
+
+a {
+  padding: 5px 10px;
+  text-decoration: none;
+  display: block;
+  width: 100px;
+  border: 2px;
+  margin-bottom: 10px;
+}

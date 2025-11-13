@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Text Hizalama</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Alan+Sans:wght@300..900&family=Bungee+Spice&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      .bungee-spice-regular {
+        font-family: "Bungee Spice", sans-serif;
+        font-weight: 400;
+        font-style: normal;
+      }
+      p#paragraf1 {
+        text-align: right;
+      }
+      p#paragraf2 {
+        text-align: center;
+      }
+      p#paragraf3 {
+        border: 2px solid gray;
+        padding: 10px;
+        column-count: 3;
+        /* column-count:2 textin 2 sütuna ayrılmasını sağlar*/
+        -webkit-column-count: 3;
+        -moz-column-count: 3;
+
+        column-rule: 2px solid lightcoral;
+        /*column-rule: yazıyı çizgilerle sütunlara ayırır*/
+        -webkit-column-rule: 2px solid lightcoral;
+        -moz-column-rule: 2px solid lightcoral;
+      }
+      p#paragraf4 {
+        text-align: justify;
+        /*CSS’te metin hizalama için kullanılan bir özelliktir.
+
+Normalde left, right, center gibi değerlerle metin sola, sağa ya da ortaya hizalanır.
+
+justify ise metni her iki kenara yaslar. Yani:
+
+Satırdaki kelimeler sol kenardan başlar,
+
+Aynı zamanda sağ kenara kadar uzanacak şekilde boşluklar eşit dağıtılır.*/
+
+        text-indent: 30px;
+        /*soldan 30px boşluk bırakır*/
+      }
+    </style>
+  </head>
+  <body>
+    <h2 class="bungee-spice-regular">
+      Lorem ipsum dolor sit amet consectetur.
+    </h2>
+    <p id="paragraf1">
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Obcaecati,
+      temporibus?
+    </p>
+    <p id="paragraf2">
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni, earum?
+    </p>
+    <p id="paragraf3">
+      Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quisquam,
+      similique! Lorem ipsum dolor sit amet consectetur. Lorem ipsum, dolor sit
+      amet consectetur adipisicing elit. Accusamus praesentium hic minus sit
+      corrupti eveniet beatae aliquid facilis nemo iste.
+    </p>
+    <p id="paragraf4">
+      Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quisquam,
+      similique! Lorem ipsum dolor sit amet consectetur. Lorem ipsum, dolor sit
+      amet consectetur adipisicing elit. Accusamus praesentium hic minus sit
+      corrupti eveniet beatae aliquid facilis nemo iste.
+    </p>
+  </body>
+</html>

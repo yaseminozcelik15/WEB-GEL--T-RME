@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      h2 {
+        color: gray;
+        font-size: 35px;
+        text-align: center;
+      }
+      p {
+        color: deepskyblue;
+        font-size: 25px;
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <!--Sadece tanımlandığı etiket için geçerli olmasını istediğimiz css kodlarımızı inline css olarak 
+tanımlarız. 
+ 
+** Inline css kodları direk etiket içine yazılır ve sadece o etikete uygulanır. 
+** Inline olarak yazılan css kodları aynı özellik için yazılmış diğer css kodunu ezer ve etkin 
+olur.-->
+    <!--inline etiket internal etiketten daha baskındır internal özellik verdiğinizde
+    daha sonra verdiğiniz inline özellik daha baskın gelecek inline nın dediği olacaktır-->
+    <h2 style="border: 2px solid blue">Lorem ipsum dolor sit amet.</h2>
+    <p style="text-align: justify">
+      Lorem, ipsum dolor sit amet consectetur adipisicing elit. Distinctio,
+      nisi.
+    </p>
+    <h2>Lorem ipsum dolor sit.</h2>
+    <p>
+      Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aut, suscipit.
+    </p>
+    <h2 style="color: indianred; font-size: 20px">
+      Lorem ipsum dolor sit amet.
+    </h2>
+    <p>
+      Lorem ipsum dolor sit amet consectetur, adipisicing elit. Dolorum, alias.
+    </p>
+  </body>
+</html>

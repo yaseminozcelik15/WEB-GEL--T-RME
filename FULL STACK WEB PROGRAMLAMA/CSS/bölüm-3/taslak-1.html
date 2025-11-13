@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .k {
+        width: 150px;
+        height: 150px;
+      }
+      #kutu-1 {
+        background-color: brown;
+        float: left;
+      }
+      #kutu-2 {
+        background-color: yellow;
+        float: left;
+        margin-right: 30px;
+      }
+      #kutu-3 {
+        background-color: yellowgreen;
+        float: right;
+        margin-left: 30px;
+      }
+
+      .clearfix::after {
+        content: "";
+        display: block;
+        clear: both;
+      }
+
+      #p {
+        margin: 30px;
+        border: 6px solid #111;
+      }
+      #p1 {
+        float: left;
+        border: 6px solid #111;
+        margin-left: 30px;
+        margin-right: 30px;
+      }
+      a {
+        background-color: tomato;
+      }
+      a {
+        background-color: aquamarine;
+        padding: 15px;
+      }
+      #div1 {
+        float: left;
+      }
+      #div2 {
+        float: left;
+      }
+      #div3 {
+        float: left;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <section>
+        <div id="a">
+          <a href="rowing.jpeg">rowing</a>
+        </div>
+      </section>
+      <section>
+        <div id="p">
+          <div id="kutu-1" class="k">kutu-1</div>
+          <div id="kutu-2" class="k">kutu-2</div>
+          <div id="kutu-3" class="k">kutu-3</div>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Saepe quia
+            aperiam consequatur debitis omnis. Iusto, assumenda hic at quo
+            repudiandae nostrum fugit exercitationem nobis ex corrupti ea
+            tempore voluptas minima.
+          </p>
+        </div>
+      </section>
+      <section>
+        <div id="p1">
+          <p>
+            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Cum
+            incidunt quidem maiores odio vitae a ut explicabo, aspernatur
+            laborum suscipit commodi, voluptatibus repellat corrupti impedit
+            pariatur, ullam omnis porro consequuntur?
+          </p>
+        </div>
+      </section>
+      <div style="clear: both"></div>
+
+      <div
+        id="div1"
+        style="
+          background-color: crimson;
+          width: 200px;
+          height: 100px;
+          margin: 10px;
+        "
+      >
+        div1
+      </div>
+      <div
+        id="div2"
+        style="
+          background-color: steelblue;
+          width: 200px;
+          height: 100px;
+          margin: 10px;
+        "
+      >
+        div2
+      </div>
+      <div
+        id="div3"
+        style="
+          background-color: seagreen;
+          width: 200px;
+          height: 100px;
+          margin: 10px;
+        "
+      >
+        div3
+      </div>
+    </main>
+  </body>
+</html>

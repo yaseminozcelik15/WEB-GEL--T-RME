@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+    }
+    html {
+      scroll-behavior: smooth;
+    }
+
+    h1 {
+      text-align: center;
+    }
+    .show p {
+      font-size: 20px;
+      color: rgb(255, 255, 255);
+      text-align: left;
+    }
+    .show {
+      display: inline-block;
+      width: calc(100% - 74px);
+      text-align: left;
+    }
+
+    .bil {
+      text-align: left;
+    }
+    a {
+      text-decoration: none;
+      padding-right: 20px;
+      border: 3px solid #fff;
+      border-bottom: 3px solid tan;
+    }
+
+    .ana {
+      position: relative;
+      background-image: url("home-bg.jpeg");
+      background-position: center;
+      height: 500px;
+      width: 100%;
+      padding: 10px;
+      background-position: center;
+      background-size: cover;
+      background-attachment: fixed;
+    }
+    .ana h1 {
+      position: absolute;
+      margin: 0;
+      font-size: 20px;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      text-align: center;
+      border: 1px solid #111;
+      background-color: slategrey;
+      opacity: 0.2;
+      color: #fff;
+    }
+
+    #ama {
+      background-color: #fff;
+      display: inline-block;
+      width: calc(100% - 0px);
+      text-align: left;
+    }
+    .yap p {
+      text-align: center;
+    }
+    .register {
+      display: flex; /* Çocuk elemanları yan yana dizer */
+      justify-content: space-around; /* Aralarında boşluk bırakır */
+      text-align: center; /* İçerikleri ortalar */
+    }
+    .mor {
+      background-color: cadetblue;
+      height: auto;
+    }
+    .renk {
+      border-radius: 2px solid #fff;
+      background-color: darkred;
+      color: #fff;
+      margin: 50px;
+      padding-left: 20px;
+    }
+    .renk:hover {
+      color: darkred;
+      background-color: #fff;
+    }
+    .başlık {
+      text-align: center;
+    }
+    .bir {
+      background-color: gray;
+      width: 33%;
+      float: left;
+      box-shadow: 5px 10px 5px;
+      margin-right: 10px;
+    }
+    .iki {
+      background-color: cadetblue;
+      width: 33%;
+      box-shadow: 5px 10px 5px;
+      float: left;
+      margin-right: 10px;
+      margin-bottom: 50px;
+      position: relative;
+      bottom: 20px;
+    }
+
+    .üç {
+      background-color: gray;
+      width: 31%;
+      float: left;
+      box-shadow: 5px 10px 5px;
+    }
+    .b {
+      text-align: center;
+    }
+    .bb {
+      border: 1px solid #111;
+      background-color: #fff;
+      color: #111;
+      font-size: small;
+      margin: 30px;
+    }
+    .bb:hover {
+      cursor: pointer;
+      background-color: gray;
+    }
+    .tavsiye {
+      background-color: bisque;
+      color: sienna;
+      margin-left: 10px;
+      margin-right: 10px;
+      border-radius: 5px;
+    }
+    #dört {
+      float: right;
+      border-radius: 3px;
+      padding-left: 20px;
+    }
+    #dört:hover {
+      background-color: #fff;
+      color: tan;
+    }
+
+    .mainheader {
+      position: fixed;
+      width: 100%;
+      top: 0;
+      z-index: 1;
+    }
+    #backtotop {
+      position: fixed;
+      right: 10px;
+      bottom: 10px;
+      border: none;
+      color: tan;
+    }
+    #backtotop :hover {
+      color: brown;
+      transition: color 0.6s;
+    }
+    .footer {
+      background-color: #fff; /* şerit rengi */
+      color: #fff; /* yazı rengi */
+      text-align: center; /* ortalama */
+      padding: 15px 0; /* yukarı aşağı boşluk */
+      margin-top: 30px; /* içerikten biraz ayırır */
+      font-size: 14px;
+    }
+    .div {
+      background-color: tan;
+      display: inline-block;
+      width: calc(100% - 0px);
+      height: 100px;
+    }
+    .p1 {
+      float: left;
+      padding-left: 50px;
+      color: #fff;
+      padding-top: 20px;
+    }
+    .p2 {
+      float: left;
+      color: #fff;
+      padding-left: 200px;
+      padding-right: 200px;
+      padding-top: 20px;
+    }
+    .p3 {
+      float: left;
+      color: #fff;
+      padding-top: 20px;
+    }
+  </style>
+  <body id="body">
+    <header class="mainheader" style="background-color: tan">
+      <nav class="show">
+        <thead>
+          <tr>
+            <th><p class="bil">MovieApp</p></th>
+            <th><a id="bir" href="">Home</a></th>
+            <th><a id="iki" href="">Movies</a></th>
+            <th><a id="üç" href="">Contact</a></th>
+            <th><a id="dört" href="https://www.youtube.com/">Login</a></th>
+          </tr>
+        </thead>
+      </nav>
+    </header>
+    <main>
+      <div class="ana">
+        <h1>Millions of movies,TV shows and people to discover.Explore now</h1>
+      </div>
+
+      <section id="ama">
+        <h1>How it works?</h1>
+      </section>
+      <section>
+        <div class="yap">
+          <p>
+            We will show you step by step how to start watching your favorite
+            movies & tv shows starting now!
+          </p>
+        </div>
+      </section>
+      <section>
+        <div class="register">
+          <table width="120%">
+            <thead>
+              <tr>
+                <th>
+                  <i class="fas fa-sign-in-alt fa-3x"></i>
+                  <h1 id="biri">Register</h1>
+                </th>
+                <th>
+                  <i class="fab fa-buffer fa-3x"></i>
+                  <h1 id="ikii">Choose a Plan</h1>
+                </th>
+                <th>
+                  <i class="far fa-smile fa-3x"></i>
+                  <h1 id="üçüü">Enjoy Movies</h1>
+                </th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nam
+                  dolor repellendus minus doloribus tenetur accusamus?
+                </td>
+                <td>
+                  Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nam
+                  dolor repellendus minus doloribus tenetur accusamus?
+                </td>
+                <td>
+                  Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nam
+                  dolor repellendus minus doloribus tenetur accusamus?
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+      <section>
+        <div>
+          <table>
+            <tbody>
+              <tr>
+                <td>
+                  <img
+                    width="500px"
+                    height="400px"
+                    src="https://hommes.studio/wp-content/uploads/teletubby-style-modern-house-hidden-in-the-landscape-1.jpg"
+                    alt=""
+                  />
+                </td>
+                <td class="mor">
+                  <h1>Watch all Movies & TV Shows once they get released!</h1>
+                  <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                    Voluptate aperiam deserunt quaerat? Doloremque expedita
+                    repellendus adipisci eligendi nobis illum! Perferendis ab
+                    blanditiis eius iste incidunt esse numquam asperiores hic
+                    suscipit.
+                  </p>
+                  <a
+                    class="renk"
+                    width="250px"
+                    href="file:///C:/Users/yasem/OneDrive/Masa%C3%BCst%C3%BC/WEB%20GEL%C4%B0%C5%9ET%C4%B0RME/CSS/taslak.html"
+                    >View Features</a
+                  >
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+      <section>
+        <h1 class="başlık">Become a Premium Member</h1>
+        <div class="bir">
+          <h1 class="b">Free</h1>
+          <h1 class="b">0/month</h1>
+          <ul>
+            <li>HD available</li>
+            <li>Unlimited Movies and TV shows</li>
+            <li>Watch on your phone & tablet</li>
+            <li>Download and watch offline</li>
+            <li>Screens you can watch</li>
+            <li>First Month Free</li>
+          </ul>
+          <h1 class="bb">Choose Plan</h1>
+        </div>
+        <div class="iki">
+          <h1 class="tavsiye">Recommended</h1>
+          <h1 class="b">Basic</h1>
+          <h1 class="b">$9.99/month</h1>
+          <ul>
+            <li>HD available</li>
+            <li>Unlimited Movies and TV shows</li>
+            <li>Watch on your phone & tablet</li>
+            <li>Download and watch offline</li>
+            <li>Screens you can watch</li>
+            <li>First Month Free</li>
+          </ul>
+          <h1 class="bb">Choose Plan</h1>
+        </div>
+        <div class="üç">
+          <h1 class="b">Premium</h1>
+          <h1 class="b">$19.99/month</h1>
+          <ul>
+            <li>HD available</li>
+            <li>Unlimited Movies and TV shows</li>
+            <li>Watch on your phone & tablet</li>
+            <li>Download and watch offline</li>
+            <li>Screens you can watch</li>
+            <li>First Month Free</li>
+          </ul>
+          <h1 class="bb">Choose Plan</h1>
+        </div>
+      </section>
+      <section>
+        <div class="div">
+          <p class="p1">974 Movies</p>
+          <p class="p2">456 TV Shows</p>
+          <p class="p3">976 Users</p>
+        </div>
+      </section>
+    </main>
+
+    <a href="#body" id="backtotop">
+      <i class="fas fa-chevron-circle-up"></i>
+    </a>
+  </body>
+</html>

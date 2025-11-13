@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ID ve Sınıf Kullanımı</title>
+    <style>
+      p {
+        color: blue;
+        font-size: 30px;
+      }
+      .kirmizi {
+        color: crimson;
+      }
+      .sari {
+        color: yellow;
+        font-size: 25px;
+      }
+      .f15 {
+        font-size: 15px;
+      }
+      #baslik {
+        color: darkslategray;
+        font-size: 40px;
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <!--Etiketlere verdiğimiz benzersiz isme id denir.  
+** Bir html dökümanında aynı id ismiyle sadece bir etiket olmalıdır. 
+** id ile seçim yaparken # işareti kullanılır.
+
+Class ismine göre yaptığımız seçme işlemidir.  
+** bir class ismi bir html dökümanında istenildiği kadar kullanılabilir. 
+** class ile seçme işleminde “.” (nokta) işareti kullanılır. 
+** bir etikete birden fazla class verilebilir. 
+-->
+    <!--id yalnızca bir kere kullanılabiliyorken class birden fazla etiket için kullanılabilir-->
+    <h1 id="baslik">Lorem ipsum dolor sit.</h1>
+    <p>
+      Lorem ipsum dolor sit amet, consectetur adipisicing elit. Repellat, illo?
+    </p>
+    <p style="color: crimson">
+      Lorem ipsum dolor sit amet, consectetur adipisicing elit. Repellat, illo?
+    </p>
+    <p class="f15">
+      Lorem ipsum dolor sit amet, consectetur adipisicing elit. Repellat, illo?
+    </p>
+    <p class="kirmizi">
+      Lorem ipsum dolor sit amet, consectetur adipisicing elit. Repellat, illo?
+    </p>
+    <p class="sari">
+      Lorem ipsum dolor sit amet, consectetur adipisicing elit. Repellat, illo?
+    </p>
+  </body>
+</html>

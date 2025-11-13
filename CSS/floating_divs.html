@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Floating Divs</title>
+    <style>
+      #container {
+        background: gray;
+        width: auto;
+      }
+      div {
+        width: 150px;
+        height: 150px;
+        margin: 5px;
+        overflow: scroll;
+      }
+      #birinci {
+        background: blue;
+        float: left;
+      }
+      #ikinci {
+        background: coral;
+        float: left;
+      }
+      #üçüncü {
+        background: green;
+        float: left;
+      }
+      #dördüncü {
+        float: left;
+        background: goldenrod;
+      }
+    </style>
+  </head>
+  <body>
+    <!--overflow değerleri ve davranışları
+
+ overflow: visible;
+
+Varsayılan değerdir (yani hiç yazmazsan bu çalışır).
+İçerik kutunun dışına taşar, gizlenmez.
+Örnek: Yazılar kutudan dışarı fırlar.
+
+ overflow: hidden;
+
+İçerik kutunun dışına çıkıyorsa, taşan kısım gizlenir.
+Scroll (kaydırma çubuğu) göstermez.
+Yani fazlalık “kesilir”.
+
+ overflow: scroll;
+
+İçerik taşsa da taşmasa da her zaman kaydırma çubuğu ekler.
+Kullanıcı scroll yaparak içeriği görebilir.
+
+ overflow: auto;
+
+İçerik taşarsa scroll çıkar, taşmazsa çıkmaz.
+Yani otomatik karar verir.-->
+    <div id="container">
+      <div id="birinci"></div>
+      <div id="ikinci"></div>
+      <div id="üçüncü"></div>
+      <div id="dördüncü"></div>
+    </div>
+  </body>
+</html>

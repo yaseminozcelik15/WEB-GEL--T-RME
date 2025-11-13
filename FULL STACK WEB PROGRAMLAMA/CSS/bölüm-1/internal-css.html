@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <!--Internal Css Nedir ve Nasıl Kullanılır ?
+Internal css <head> </head> etiketleri arasına <style type="text/css"> </style> etiketleri eklenerek kullanılır.
+
+<head>
+
+   <style type="text/css"> 
+   
+        h1{
+           font-size :32px;
+           color :blue;  
+        }
+
+   </style>
+
+</head>
+Internal olarak tanımlanan css kodları sadece bulunduğu html sayfasını ilgilendirir. Yani index.html sayfamız içindeki tüm <h1> etiketleri için font büyüklüğü 32 px ve yazı rengi mavi olarak tanımlanır.
+ Ancak about.html sayfamız için bu özellikler etkin olmaz. Eğer aynı özellikleri about.html sayfası içinde uygulansın istiyorsak aynı tanımlamaları about.html sayfasında da yapmamız gerekir.
+ Dolayısıyla sadece bir .html sayfasına özgü olan özellikleri Internal olarak tanımlamak mantıklıdır.-->
+    <style>
+      section {
+        background-color: #2e4c6d;
+        text-align: center;
+      }
+
+      h1 {
+        color: #fff;
+      }
+
+      h2 {
+        color: #fc997c;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- internal css -->
+
+    <main>
+      <section>
+        <h1>Welcome To MovieApp</h1>
+      </section>
+      <section>
+        <h2>How it works?</h2>
+      </section>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <!--
+html etiketlerinin durumunu kontrol ettikten sonra uygulayacağımız css kodları için 
+kullanılır. 
+** css kodları bir etiketin tamamı için kullanılır. 
+ 
+selector:pseudo-class { 
+     property:value; 
+}
+
+a:link {   }       => linkin normal durumu 
+a:visited {   }   => ziyaret edilmiş link 
+a:hover {   }     => linkin üzerine geldiğimiz an 
+a:active {   }    => linke tıkladığımız an 
+div:hover {  }  => div üzerine geldiğimiz an
+-->
+    <style>
+      a {
+        border: 1px solid gray;
+        padding: 5px 8px;
+        display: inline-block;
+        text-decoration: none;
+        width: 60px;
+        text-align: center;
+      }
+
+      a:link {
+        color: red;
+        /*a:link { color: red; }
+
+a:link → Henüz hiç ziyaret edilmemiş linkleri seçer.
+
+color: red; → Bu linkler kırmızı görünür.
+
+👉 Örnek: Daha önce tıklamadığın bir link → kırmızı.*/
+      }
+
+      a:visited {
+        color: green;
+        /*a:visited { color: green; }
+
+a:visited → Daha önce ziyaret edilmiş (tıklanmış) linkleri seçer.
+
+color: green; → Bu linkler yeşil görünür.
+
+👉 Örnek: Daha önce açtığın bir siteye giden link → yeşil.*/
+      }
+
+      a:hover {
+        color: #fff;
+        background-color: yellow;
+        /*a:hover { color: #fff; background-color: yellow; }
+
+a:hover → Fareyi linkin üstüne getirince çalışır.
+
+color: #fff; → Yazı rengi beyaz olur.
+
+background-color: yellow; → Arka plan sarı olur.
+
+👉 Yani linkin üstüne geldiğinde → beyaz yazı + sarı kutu gibi görünür.*/
+      }
+
+      a:active {
+        color: #fff;
+        background-color: violet;
+        /*a:active { color: #fff; background-color: violet; }
+
+a:active → Linke tıkladığın anda (basılı tutarken) çalışır.
+
+color: #fff; → Yazı rengi beyaz olur.
+
+background-color: violet; → Arka plan mor (menekşe rengi) olur.
+
+👉 Yani tıklama anında link mor kutu gibi görünür.*/
+      }
+
+      div:hover p {
+        display: block;
+        /*div:hover p { display: block; }
+
+div:hover → Fareyi bir div kutusunun üzerine getirince çalışır.
+
+p → O div içindeki <p> elementleri hedeflenir.
+
+display: block; → Normalde gizlenmiş (örneğin display: none; yapılmış) olan paragraf görünür hale gelir.*/
+      }
+
+      p {
+        /*2️⃣ display: none;
+
+Bu özellik, seçilen elemanı tamamen gizler.
+
+Hem görünmez olur hem de sayfada hiç yer kaplamaz.
+
+Sanki o <p> hiç yazılmamış gibi davranır.
+
+📌 Fark:
+
+visibility: hidden; → Eleman gizlenir ama boş alanını bırakır.
+
+display: none; → Eleman gizlenir ve hiç yokmuş gibi sayfadan kaybolur.*/
+        display: none;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Pseudo classes -->
+
+    <a href="borders1.html">Home</a>
+    <a href="box-model1.html">Products</a>
+    <a href="combinators1.html">About</a>
+
+    <br /><br />
+
+    <div>
+      Click here!
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Sequi totam
+        saepe quis similique aut porro officiis ad. Et tempora laboriosam a
+        perspiciatis debitis vero ipsam delectus, voluptates harum nulla
+        officia?
+      </p>
+    </div>
+
+    <!-- Pseudo elements  -->
+  </body>
+</html>

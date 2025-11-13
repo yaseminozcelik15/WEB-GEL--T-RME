@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+      }
+
+      #showcase {
+        background-color: #2e4c6d;
+        height: 500px;
+        width: 100%;
+        padding: 10px;
+      }
+
+      #how-it-works {
+        background-color: #fc997c;
+        padding: 10px;
+      }
+
+      .main-header {
+        background-color: #fc997c;
+        padding: 8px 16px;
+      }
+
+      .main-nav {
+        display: inline-block;
+        width: calc(100% - 99px);
+        /*width: calc(100% - 99px);
+
+calc() fonksiyonu CSS’te hesaplama yapmaya yarar.
+
+Burada genişlik, bulunduğu alanın %100’ünden 99px çıkarılarak ayarlanıyor.
+
+📌 Örn: Eğer sayfanın genişliği 1200px ise:
+100% = 1200px
+calc(100% - 99px) = 1101px
+
+Yani eleman tam genişliği kaplamıyor; sağdan/ soldan 99px kadar boşluk bırakılmış oluyor.*/
+        text-align: right;
+      }
+      .main-nav__items {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+        /*🔹 list-style
+
+Bu özellik, liste işaretlerinin (bullet, rakam, vb.) nasıl görüneceğini belirler.
+
+Genelde <ul> (unordered list – sırasız liste) ve <ol> (ordered list – sıralı liste) elemanlarında kullanılır.
+
+🔹 none
+
+Bu değer, liste işaretlerini tamamen kaldırır.
+
+Yani <ul> içindeki siyah noktalar (•) veya <ol> içindeki rakamlar (1, 2, 3...) görünmez olur.
+
+Liste elemanları (<li>) içerik olarak kalır ama önündeki işaret kaybolur.*/
+      }
+
+      .main-nav__item {
+        display: inline-block;
+        margin: 0 10px;
+      }
+
+      .main-header__logo {
+        color: #fff;
+        text-decoration: none;
+        font-weight: bold;
+        font-size: 21px;
+      }
+
+      .main-nav__item a {
+        text-decoration: none;
+        color: #fff;
+      }
+
+      .main-nav__item a:hover,
+      .main-nav__item:hover::before {
+        /*.main-nav__item a:hover,
+
+.main-nav__item sınıfı içindeki <a> etiketi (yani bağlantı) üzerine gelindiğinde (hover),
+bu kural çalışacak.
+
+Örneğin menüdeki link üzerine fare ile gelince renk değiştirilecek.
+
+.main-nav__item:hover::before
+
+.main-nav__item elementinin kendisi üzerine gelindiğinde (hover),
+onun önüne eklenen pseudo-element (::before) de bu kurala dahil oluyor.
+
+Yani .main-nav__item için daha önce content: "" ile tanımlanmış bir ::before varsa,
+onun rengi de değişir.
+
+color: #2e4c6d;
+
+Hem link (a:hover) hem de pseudo-element (::before) için metin rengi #2e4c6d olacak.
+
+Eğer ::before için content ile bir ikon, yazı ya da sembol eklendiyse, 
+onun rengi de bu şekilde değişir.*/
+        color: #2e4c6d;
+      }
+
+      .main-nav__item:active::before,
+      .main-nav__item a:active {
+        /*:active nedir?
+
+:active bir CSS pseudo-class’tır.
+
+Bir elemente tıklama anında uygulanır.
+
+Yani kullanıcı, farenin sol tuşunu basılı
+tuttuğu o kısa anda element active hale gelir.
+.main-nav__item:active::before
+
+.main-nav__item öğesine tıklanıp aktif hale 
+getirildiğinde (:active), o öğenin ::before pseudo-elementi etkilenir.
+
+Yani ::before ile eklenmiş sembol, ikon ya da süsleme varsa, 
+tıklama anında rengi değişir.
+
+.main-nav__item a:active
+
+.main-nav__item içindeki link (<a>) tıklandığında (:active),
+o linkin rengi değişir.
+
+Bu, kullanıcı linki tıklayıp basılı tuttuğu anda görülen renktir
+(tıklamayı bırakınca eski haline döner).
+
+color: #fff;
+
+Yukarıdaki her iki durumda da renk beyaz olacak.
+Yani hover kodun, fareyle üzerine gelme efektiydi;
+bu active kodun ise tıklama anındaki efekti.*/
+        color: #fff;
+      }
+
+      .main-nav__item::before {
+        /*.main-nav__item::before
+
+.main-nav__item sınıfına sahip her elementin önüne (before) sanal bir içerik eklenir.
+
+::before → HTML’de yazılmamış ama CSS ile sanal olarak eklenen bir “pseudo-element”tir.
+
+content: "\2022";
+
+content özelliği ile bir içerik ekleniyor.
+
+"\2022" → Unicode karakteridir. Bu karakter ● (bullet point) yani küçük yuvarlak noktadır.
+
+Yani her .main-nav__item elementinin başına otomatik olarak bir nokta eklenir.
+
+color: #fff;
+
+Eklenen bu ● noktanın rengi beyaz (#fff) yapılır.
+Bu kod şunu yapıyor:
+
+Menüdeki her .main-nav__item öğesinin başına beyaz renkli bir nokta (●) ekliyor.
+
+HTML’ye ekstra bir <span> ya da sembol yazmana gerek kalmadan, CSS ile otomatik süsleme yapabiliyorsun.*/
+        content: "\2022";
+        color: #fff;
+      }
+
+      .main-nav__item--login a {
+        color: #fff;
+        background-color: #2e4c6d;
+        padding: 4px 16px;
+        border-radius: 8px;
+        border: 2px solid #fff;
+      }
+
+      .main-nav__item--login a:hover {
+        /*.main-nav__item--login a:hover
+
+.main-nav__item--login sınıfına sahip menü öğesinin içindeki <a> linkini seçiyor.
+
+:hover → fareyle üzerine gelindiğinde bu kurallar devreye giriyor.
+
+Yani normalde login linki mavi arka plan + beyaz yazı ile gözüküyor; ama
+fareyi üzerine götürünce bu yeni stil uygulanıyor.*/
+        color: #2e4c6d;
+        border: 2px solid #2e4c6d;
+        background-color: #fff;
+      }
+
+      .main-nav__item--login::before {
+        /*.main-nav__item--login::before
+
+Buradaki ::before, pseudo-element (sahte eleman) anlamına gelir.
+
+Normalde bir elementin içine (başına) sanal olarak yeni bir içerik ekler.
+
+Örneğin:
+
+p::before {
+  content: "👉 ";
+}
+
+
+yazdığında, her <p> etiketinin başına otomatik olarak 👉 sembolü eklenir.
+
+Bu örnekte ise .main-nav__item--login adlı sınıfa sahip öğenin önüne bir içerik eklenmesi kastediliyor.
+
+2. content: none;
+
+content özelliği, pseudo-elementin (yapay elemanın) ne göstereceğini belirler.
+
+content: "metin"; → Metin ekler.
+
+content: url("ikon.png"); → Resim ekler.
+
+content: ""; → Boş içerik ekler ama pseudo-element yine var olur.
+
+content: none; → Pseudo-elementi tamamen kaldırır (hiç oluşturmaz).
+
+✅ Yani bu kod, .main-nav__item--login öğesinin önüne eklenmiş 
+olabilecek yapay bir içerik (örneğin ikon, çizgi, süsleme) varsa onu tamamen iptal ediyor.*/
+        content: none;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="main-header">
+      <a href="#" class="main-header__logo">MovieApp</a>
+      <nav class="main-nav">
+        <ul class="main-nav__items">
+          <li class="main-nav__item">
+            <a href="#">Filmler</a>
+          </li>
+          <li class="main-nav__item">
+            <a href="#">Diziler</a>
+          </li>
+          <li class="main-nav__item main-nav__item--login">
+            <a href="#">Login</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="showcase">
+        <h1>Welcome to MovieApp</h1>
+      </section>
+      <section id="how-it-works">
+        <h2>How it works?</h2>
+      </section>
+    </main>
+  </body>
+</html>
